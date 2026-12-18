@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía · Lupocompras</title>
+<meta name="description" content="Guía de compra de Lupocompras: tabla comparativa, alternativas por presupuesto y veredicto, con el link directo a Mercado Libre.">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFB800'/%3E%3Ccircle cx='27' cy='27' r='13' fill='%23fff' stroke='%230F1B2D' stroke-width='6'/%3E%3Cline x1='37' y1='37' x2='50' y2='50' stroke='%230F1B2D' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- PASO DE DESPLIEGUE: reemplazar la URL de og:image por la dirección publicada definitiva -->
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://lupocompras.cl/assets/img/compartir.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/estilos.css?v=1">
+<link rel="stylesheet" href="assets/css/guia.css?v=1">
+</head>
+<body class="page-guia">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="lupa" viewBox="0 0 40 40"><g class="lens-ring"><circle cx="15.5" cy="17.5" r="11" fill="#fff" stroke="currentColor" stroke-width="5.2"/><line x1="24" y1="26" x2="35" y2="37" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Lupocompras, inicio">
+      <span class="word" aria-hidden="true">lup<svg><use href="#lupa"/></svg></span>
+      <span class="sub" aria-hidden="true">COMPRAS</span>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav-links">
+        <li><a href="index.html#guia-semana">← Volver al inicio</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <article class="guia wrap" id="guia">
+    <header class="g-head obs">
+      <div class="meta rv"><span class="pill y" data-g="categoria"></span><span class="pill" data-g="fecha"></span><span class="pill ex" data-ejemplo hidden>Guía de ejemplo</span></div>
+      <h1 class="rv" data-g="titulo">Cargando guía</h1>
+      <p class="rv bajada" data-g="bajada"></p>
+    </header>
+
+    <section class="g-verdict obs" aria-labelledby="t-ver">
+      <div class="g-verdict-in rv">
+        <div class="mascot-mini" data-mascota aria-hidden="true"></div>
+        <div>
+          <span class="tag" id="t-ver">El veredicto del lobo</span>
+          <p class="v-text" data-g="veredicto"></p>
+          <a class="btn btn-accent" data-g="link-top" href="#" target="_blank" rel="sponsored noopener">Ver la recomendada en Mercado Libre <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="g-table obs" aria-labelledby="t-tab">
+      <h2 class="rv" id="t-tab">Tabla comparativa</h2>
+      <div class="table-scroll rv" tabindex="0" role="region" aria-label="Tabla comparativa, desplázala hacia los lados en el teléfono">
+        <table id="tabla"></table>
+      </div>
+      <p class="small rv">Precios de referencia revisados en la fecha indicada. El precio final es el que muestra Mercado Libre al momento de comprar.</p>
+    </section>
+
+    <section class="g-alts obs" aria-labelledby="t-alt">
+      <h2 class="rv" id="t-alt">Según tu presupuesto</h2>
+      <div class="alts" id="alts"></div>
+    </section>
+
+    <section class="g-rev obs" aria-labelledby="t-rev">
+      <h2 class="rv" id="t-rev">Qué revisamos para esta guía</h2>
+      <ul class="checks" id="revisamos"></ul>
+      <p class="small rv">Usamos links de afiliado de Mercado Libre: si compras con ellos recibimos una comisión y a ti no te cuesta nada extra. <a href="index.html#transparencia">Lee cómo trabajamos</a>.</p>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom" style="margin-top:0;border-top:0;padding-top:0"><span>© <span id="anio">2026</span> Lupocompras</span><span>Hecho en Chile, con lupa.</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/datos.js?v=1"></script>
+<script src="assets/js/mascota.js?v=1"></script>
+<script src="assets/js/guia.js?v=1"></script>
+</body>
+</html>
