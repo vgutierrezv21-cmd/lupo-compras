@@ -20,13 +20,15 @@
     set('titulo', g.titulo);
     set('bajada', g.bajada);
     set('veredicto', g.veredicto);
+    set('num-opciones', g.opciones.length + ' opciones');
     $$('[data-g="link-guia"]').forEach(function (a) { a.href = 'guia.html?g=' + encodeURIComponent(g.id); });
     var lineas = $('[data-g="lineas"]');
     if (lineas) lineas.innerHTML = g.opciones.map(function (o) {
-      var baja = o.precioAntes && o.precioAntes > o.precio;
+      var conPrecio = typeof o.precio === 'number' && o.precio > 0;
+      var baja = conPrecio && !o.antesInflado && o.precioAntes && o.precioAntes > o.precio;
       return '<div class="rline' + (o.destacada ? ' on' : '') + '">' +
         '<span class="lbl">' + esc(o.etiqueta) + (o.destacada ? ' <span class="badge">Recomendada</span>' : '') + '</span>' +
-        '<span class="price">' + clp(o.precio) + (baja ? '<span class="old"> ' + clp(o.precioAntes) + '</span>' : '') + '</span>' +
+        '<span class="price">' + (conPrecio ? clp(o.precio) : 'Por confirmar') + (baja ? '<span class="old"> ' + clp(o.precioAntes) + '</span>' : '') + '</span>' +
         '<span class="why">' + esc(o.resumen) + '</span></div>';
     }).join('');
   }
@@ -43,8 +45,10 @@
   var cats = $('#cats');
   if (cats) cats.innerHTML = (D.categorias || []).map(function (c) {
     var on = c.estado === 'activa';
-    return '<div class="cat rv' + (on ? ' activa' : '') + '"><svg viewBox="0 0 44 44" aria-hidden="true">' + (ICONS[c.icono] || ICONS.tech) + '</svg>' +
-      '<h3>' + esc(c.nombre) + '</h3><span class="pill">' + (on ? 'Guías disponibles' : 'Pronto') + '</span></div>';
+    var inner = '<svg viewBox="0 0 44 44" aria-hidden="true">' + (ICONS[c.icono] || ICONS.tech) + '</svg>' +
+      '<h3>' + esc(c.nombre) + '</h3><span class="pill">' + (on ? 'Ver la guía →' : 'Pronto') + '</span>';
+    if (on && c.guia) return '<a class="cat rv activa" href="guia.html?g=' + encodeURIComponent(c.guia) + '">' + inner + '</a>';
+    return '<div class="cat rv' + (on ? ' activa' : '') + '">' + inner + '</div>';
   }).join('');
 
   /* ---- calendario ---- */

@@ -377,3 +377,5 @@ footer{background:var(--canvas-deep);padding:56px 0 40px;font-size:14px;color:va
   .chart-veil{display:none}
   .step:hover{transform:none}
 }
+a.cat{text-decoration:none;color:inherit}
+a.cat.activa{color:var(--ink)}
