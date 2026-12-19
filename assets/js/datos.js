@@ -50,7 +50,7 @@ window.LUPO = {
           otraTienda: { precio: 19990, donde: "Lider (modelo básico QP1424)" },
           veredicto: "Cómprala",
           resumen: "31% de descuento. El QP1424 de Lider es la versión más básica.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2jHETRj",
         },
         {
           etiqueta: "Dobble",
@@ -60,7 +60,7 @@ window.LUPO = {
           otraTienda: { precio: 14990, donde: "Falabella" },
           veredicto: "Cómprala",
           resumen: "Más barato en Mercado Libre. Juego rápido para toda la familia.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/15prYBJ",
         },
         {
           etiqueta: "Monopoly",
@@ -68,7 +68,7 @@ window.LUPO = {
           precio: 22990,
           veredicto: "Cómprala",
           resumen: "Clásico para jugar en familia en las vacaciones.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1jqNCQj",
         },
         {
           etiqueta: "LEGO",
@@ -76,7 +76,7 @@ window.LUPO = {
           precio: 14990,
           veredicto: "Cómprala",
           resumen: "Tres modelos en una caja: regalo para niños desde $15 mil.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2Yo1Enq",
         },
         {
           etiqueta: "Stanley",
@@ -85,7 +85,7 @@ window.LUPO = {
           otraTienda: { precio: 31990, donde: "Sodimac (Adventure, oferta)" },
           veredicto: "Compara",
           resumen: "Sodimac lo tuvo bastante más barato y Paris lo vende a $45.990. Si no hay apuro, compara.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1eoGnSS",
         },
       ],
     },
@@ -108,7 +108,7 @@ window.LUPO = {
           otraTienda: { precio: 27990, donde: "Paris (mismo precio)" },
           veredicto: "Cómprala",
           resumen: "Unos $20.000 menos que en Falabella. Marca confiable y batería larga.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/314JBxT",
         },
         {
           etiqueta: "Sony WF-C510",
@@ -119,7 +119,7 @@ window.LUPO = {
           otraTienda: { precio: 29990, donde: "Falabella / Paris" },
           veredicto: "Cómprala",
           resumen: "Mismo precio en las tres tiendas grandes: elige por despacho.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1uYyenK",
         },
         {
           etiqueta: "FreeBuds SE 2",
@@ -128,7 +128,7 @@ window.LUPO = {
           precioAntes: 24990,
           veredicto: "Cómprala",
           resumen: "La opción más barata de marca conocida: 40 h de batería e IP54.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2pkMFU6",
         },
         {
           etiqueta: "JBL Go 4",
@@ -139,7 +139,7 @@ window.LUPO = {
           otraTienda: { precio: 34990, donde: "Lider (vendedor externo)" },
           veredicto: "Compara",
           resumen: "En Mercado Libre va de $40.730 a $49.991 según vendedor. Compara antes de comprar.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1dNXQ7p",
         },
         {
           etiqueta: "Smart Band 11",
@@ -148,7 +148,7 @@ window.LUPO = {
           precioAntes: 54990,
           veredicto: "Compara",
           resumen: "La Smart Band 9 Active es más barata, pero viene desde China y no llega para Navidad.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2Z8XXdx",
         },
       ],
     },
@@ -170,7 +170,7 @@ window.LUPO = {
           otraTienda: { precio: 29990, donde: "Falabella" },
           veredicto: "Cómprala",
           resumen: "$4.000 menos que en Falabella y es balón de partido.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1jLZ17r",
         },
         {
           etiqueta: "Trionda Training",
@@ -189,7 +189,7 @@ window.LUPO = {
           otraTienda: { precio: 19990, donde: "adidas.cl (Messi Club)" },
           veredicto: "Cómprala",
           resumen: "Las más vendidas y con despacho rápido.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2djEpAd",
         },
         {
           etiqueta: "Bolso Nike",
@@ -198,7 +198,7 @@ window.LUPO = {
           precioAntes: 44990,
           veredicto: "Cómprala",
           resumen: "Útil para quien juega o va al gimnasio.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/12NE3D2",
         },
         {
           etiqueta: "Balón Real Madrid",
@@ -207,7 +207,7 @@ window.LUPO = {
           precioAntes: 13990,
           veredicto: "Cómprala",
           resumen: "Regalo económico para niños hinchas.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/12BgD9y",
         },
       ],
     },
@@ -230,7 +230,7 @@ window.LUPO = {
           otraTienda: { precio: 32990, donde: "Falabella" },
           veredicto: "Cómprala",
           resumen: "4,8 estrellas en Mercado Libre. En Paris llega a $49.491.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2DHCDkr",
         },
         {
           etiqueta: "Corbatero",
@@ -238,7 +238,7 @@ window.LUPO = {
           precio: 9990,
           veredicto: "Cómprala",
           resumen: "Audio claro para TikTok y Reels. Revisa que sea USB-C o Lightning según tu teléfono.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1QUcLXH",
         },
         {
           etiqueta: "Fifine K031B",
@@ -247,7 +247,7 @@ window.LUPO = {
           otraTienda: { precio: 15990, donde: "Falabella (caja abierta)" },
           veredicto: "Compara",
           resumen: "En Mercado Libre el mismo modelo va de $22.390 a $49.770 según vendedor.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1qBsN44",
         },
         {
           etiqueta: "Brazo + antipop",
@@ -256,7 +256,7 @@ window.LUPO = {
           otraTienda: { precio: 11990, donde: "Falabella" },
           veredicto: "Compara",
           resumen: "Complemento natural del K669B. Busca la misma versión y compara.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/13mPk1T",
         },
         {
           etiqueta: "Aro de luz",
@@ -264,7 +264,7 @@ window.LUPO = {
           precio: null,
           veredicto: "Compara",
           resumen: "Básico para grabar de noche. Elige un vendedor con reputación verde.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/1hMwqwt",
         },
       ],
     },
@@ -288,7 +288,7 @@ window.LUPO = {
           otraTienda: { precio: 27990, donde: "Falabella" },
           veredicto: "Cómprala",
           resumen: "Mismo precio en Falabella; en Paris entre $28.990 y $31.990.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2AkK4C9",
         },
         {
           etiqueta: "Mouse M280",
@@ -297,7 +297,7 @@ window.LUPO = {
           precioAntes: 18990,
           veredicto: "Cómprala",
           resumen: "Tienda oficial Logitech con descuento. Práctico y barato.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2HBxtXL",
         },
         {
           etiqueta: "Webcam C270",
@@ -306,7 +306,7 @@ window.LUPO = {
           precioAntes: 34990,
           veredicto: "Cómprala",
           resumen: "Varios vendedores a este precio. Evita los de envío internacional.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2KqdWGJ",
         },
         {
           etiqueta: "Lámpara LED",
@@ -315,7 +315,7 @@ window.LUPO = {
           precioAntes: 28990,
           veredicto: "Cómprala",
           resumen: "Luz regulable para estudiar o trabajar.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2QQ4rJB",
         },
         {
           etiqueta: "Soporte notebook",
@@ -323,7 +323,7 @@ window.LUPO = {
           precio: null,
           veredicto: "Compara",
           resumen: "Mejora la postura. Compara reputación del vendedor y altura máxima.",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/15etgE5",
         },
       ],
     },
