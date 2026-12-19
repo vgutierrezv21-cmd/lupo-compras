@@ -180,7 +180,7 @@ window.LUPO = {
           otraTienda: { precio: 15990, donde: "Falabella (Training Box)" },
           veredicto: "Compara",
           resumen: "Más barato en Falabella ($15.990) y Paris ($16.990).",
-          link: "PEGA_TU_LINK",
+          link: "https://meli.la/2JyGnaf",
         },
         {
           etiqueta: "Canilleras Nike",
